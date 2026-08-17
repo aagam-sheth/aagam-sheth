@@ -23,4 +23,4 @@ How AI can unlock new business models, improve customer experiences and transfor
 
 ## Connect
 
-LinkedIn: YOUR-LINKEDIN-URL
+LinkedIn: (https://www.linkedin.com/in/aagam-sheth-9b453713a/)
