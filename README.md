@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Aagam 👋
 
-<!--
-**aagam-sheth/aagam-sheth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Strategy, GTM and business operations professional with experience across enterprise SaaS and entrepreneurship.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Founder & operator at Immunit
+- Experience across enterprise GTM and growth at HighRadius
+- Interested in AI, business strategy, GTM and zero-to-one growth
+- Based in Hyderabad, India
+
+## What I work on
+
+- Go-to-market strategy
+- Business operations
+- Partnerships
+- Growth strategy
+- Strategic initiatives / Founder’s Office
+
+## What I'm exploring
+
+How AI can unlock new business models, improve customer experiences and transform how companies operate and scale.
+
+## Connect
+
+LinkedIn: YOUR-LINKEDIN-URL
